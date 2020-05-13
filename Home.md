@@ -15,5 +15,5 @@ IDEX中文官方电报群地址：  https://t.me/CloundEx_ex
 感谢您对IDEX平台的支持，IDEX团队将持续不断地为您提供更优质的产品和服务，期待您最宝贵的意见。
 
 ## **b8exchange API接口文档**
-* [API说明文档](https://github.com/cloundex/cloundexapi/wiki/API-Document) 需发送api请求
-* [API Document(EN)](https://github.com/cloundex/cloundexapi/wiki/API-Document(EN)) Get the English version of the API
+* [API说明文档](https://github.com/b8exchange/b8exchangeapi/wiki/API-Document) 需发送api请求
+* [API Document(EN)](https://github.com/b8exchange/b8exchangeapi/wiki/API-Document(EN)) Get the English version of the API
