@@ -4,7 +4,7 @@ Welcome to the b8exchangeapi wiki!
 ![b8ex](https://www.b8ex.co/images/v2/logo.png)
 
 ##  **b8exchange 公司简介**
-
+b8交易所
 
 
 ## **b8exchange API接口文档**
